@@ -1,0 +1,21 @@
+# Maven
+/target/
+
+# IDEs
+/.idea/
+/.vscode/
+/*.iml
+/nbproject/private/
+/.settings/
+/.classpath
+/.project
+
+# SO y temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Config locales/secrets (ajusta a tu caso)
+*.env
+src/main/resources/*local*.properties
+
